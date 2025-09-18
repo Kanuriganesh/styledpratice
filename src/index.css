@@ -1,0 +1,31 @@
+img{
+  width: 80%;
+}  
+.specialCss{
+   color: goldenrod;  
+   text-decoration: underline;
+} 
+ul{
+   list-style-type: none; 
+   display: flex;
+   gap: 10px;
+}  
+header{
+  display: flex; 
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px; 
+  margin: 10px;
+}   
+
+.categoryImage{
+   height: 40px;
+}  
+.imagesContainer{
+   display: flex;
+   flex-wrap: wrap;
+}  
+
+.tabeConatinerItems>p:hover{
+   cursor: pointer;
+}
